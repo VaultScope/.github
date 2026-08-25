@@ -2,9 +2,7 @@
 
 <img src="https://github.com/VaultScope/.github/blob/main/darkmode-logo.png?raw=true" alt="VaultScope" width="700">
 
-**Beyond Today. Built For What’s Next.**
-
-Infrastructure & hosting for developers, teams, and businesses.
+<img src="https://github.com/VaultScope/.github/blob/main/text.png?raw=true" alt="Infrastructure and software, engineered together." width="700">
 
 <br>
 
