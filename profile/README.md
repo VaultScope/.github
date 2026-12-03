@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://github.com/VaultScope/.github/blob/main/darkmode-logo.png?raw=true" alt="VaultScope" width="700">
+<img src="https://github.com/VaultScope/.github/blob/main/vaultscope-lockup-dark.png?raw=true" alt="VaultScope" width="700">
 
 <img src="https://github.com/VaultScope/.github/blob/main/text.png?raw=true" alt="Infrastructure and software, engineered together." width="700">
 
